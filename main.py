@@ -207,4 +207,4 @@ def consultar_usuario(email: str = Depends(verificar_token)):
 
 @app.get("/desarrollado")
 def desarrollado():
-    return {"autor": "Desarrollado por guilelrmo kaled"}
+    return {"autor": "Desarrollado por guillermo kaled"}
