@@ -200,3 +200,11 @@ def consultar_usuario(email: str = Depends(verificar_token)):
         raise HTTPException(404, "Usuario no encontrado")
 
     return usuario
+
+# =====================================
+# Agregar un endpoint 4:"/desarrollado" que identifique al desarrollador del API, devolviendo un mensaje "autor":"Desarrollado por Juan Pérez"
+# =====================================
+
+@app.get("/desarrollado")
+def desarrollado():
+    return {"autor": "Desarrollado por guilelrmo kaled"}
